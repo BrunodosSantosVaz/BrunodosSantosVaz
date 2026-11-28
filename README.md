@@ -35,6 +35,12 @@ A pergunta que move este laboratório:
 Cada repositório aqui é um experimento para responder um pedaço dela, e para dar cada vez mais
 **autonomia e ferramentas** a quem tem as ideias.
 
+E quero deixar claro: **isto não é sobre substituir programadores.** Nada do que faço aqui
+existiria sem o trabalho de quem constrói as linguagens, os frameworks, as IAs, as ferramentas
+de segurança e a infraestrutura em que tudo roda. Eu fico em cima dos ombros desses gigantes.
+A ideia é **subirmos de patamar juntos**: produto ganha autonomia para tirar ideias do papel,
+e engenharia ganha espaço para o que só ela sabe fazer bem.
+
 ## 🧭 Como eu trabalho
 
 ```text
@@ -46,6 +52,8 @@ Cada repositório aqui é um experimento para responder um pedaço dela, e para 
 - Toda tarefa vira issue, branch e pull request, com testes e revisão independente.
 - CI, CodeQL e varreduras de segurança em todos os projetos. Nada vai para produção sem o meu aval.
 - Documentação escrita para humanos **e** para as IAs que vão manter o sistema depois.
+- Código pensado para ser lido, revisado e assumido por um programador a qualquer momento.
+  Quando o assunto é arquitetura e segurança de verdade, a palavra final é de quem é da engenharia.
 
 ## 🚀 Projetos em destaque
 
@@ -67,7 +75,8 @@ Cada repositório aqui é um experimento para responder um pedaço dela, e para 
 Trabalho como **Implantador Sênior**, levando **automações e IA para dentro de empresas**:
 mapeando processos, desenhando fluxos, conectando sistemas e colocando agentes para trabalhar
 onde antes havia retrabalho manual. O que funciona no laboratório vira prática no cliente,
-e o que dói no cliente vira experimento aqui.
+e o que dói no cliente vira experimento aqui. E sempre lado a lado com os times de
+desenvolvimento, que são quem segura os sistemas de pé.
 
 ## 🧰 Minha caixa de ferramentas
 
@@ -89,9 +98,15 @@ e o que dói no cliente vira experimento aqui.
 
 ## 💬 Vamos conversar
 
-Se você também acredita que o próximo passo do desenvolvimento de software é **o time de produto
-criando em linguagem natural**, com segurança e qualidade, abre uma issue, comenta num projeto
-ou me chama. Ideias são bem-vindas, críticas mais ainda.
+Eu acredito que o próximo passo do desenvolvimento de software é **o time de produto criando em
+linguagem natural**, com segurança e qualidade, enquanto **os programadores se concentram no
+que é o coração de tudo isso**: as ferramentas, a arquitetura, a segurança e a engenharia que
+tornam esse caminho possível e confiável. Não é um lado ganhando espaço do outro, é o time
+inteiro subindo de degrau.
+
+Se você é de produto ou de engenharia e acredita nisso também, abre uma issue, comenta num
+projeto ou me chama. Ideias são bem-vindas, críticas mais ainda. Programador revisando as
+minhas gambiarras, então, é presente. 😄
 
 <div align="center">
 <br>
